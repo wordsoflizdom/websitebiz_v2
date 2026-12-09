@@ -61,7 +61,7 @@ CONTENT.home = {
   },
   "territories": {
     "label": "How I become useful",
-    "intro": "I can join at any point between the first idea and the final report. These are the moments I'm most often asked in.",
+    "intro": "I can join at any point between the first idea and the final report. These are the moments I'm most often asked in:",
     "items": [
       {
         "title": "Development",
@@ -97,7 +97,7 @@ CONTENT.home = {
   },
   "work": {
     "label": "Selected work",
-    "intro": "A few projects, in the context they happened in.",
+    "intro": "A few projects, in the context they happened in:",
     "howMany": 3,
     "link": "All selected work"
   },
