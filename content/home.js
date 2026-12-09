@@ -40,13 +40,13 @@ CONTENT.home = {
     "label": "Who I work with",
     "artists": {
       "kicker": "For artists",
-      "title": "The work is yours. The *logistics* don't have to be.",
+      "title": "The work is yours. The logistics don't have to be.",
       "text": "Funding, research, proposals and partnerships for artists building something that needs more than their time alone.",
       "link": "See how I work with artists"
     },
     "institutions": {
       "kicker": "For institutions",
-      "title": "More capacity. More *ways forward.*",
+      "title": "More capacity. More ways forward.",
       "text": "I work alongside your team to develop programmes, build partnerships, strengthen funding cases and deliver complex projects.",
       "link": "See how I work with institutions"
     }
