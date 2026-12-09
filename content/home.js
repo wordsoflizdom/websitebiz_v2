@@ -66,7 +66,7 @@ CONTENT.home = {
       {
         "title": "Development",
         "situation": "When an idea has to become a project.",
-        "text": "Research, framing and R&D that turn a proposition into something that can be funded and built."
+        "text": "Research and framing that turns a proposition into something that can be funded and built."
       },
       {
         "title": "Funding",
