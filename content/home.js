@@ -81,12 +81,12 @@ CONTENT.home = {
       {
         "title": "Intelligence",
         "situation": "When you need to know where you stand.",
-        "text": "Research, positioning, case studies and impact documentation, so decisions rest on evidence."
+        "text": "Research, positioning, case studies and impact documentation so decisions rest on evidence."
       },
       {
         "title": "Delivery",
         "situation": "When a project has to move.",
-        "text": "Production, coordination and added capacity at the stage where a team is most stretched, plus the systems that make the next project easier."
+        "text": "Production, coordination and added capacity at the stage where a team is most stretched, plus creation of the systems that make the next project easier."
       },
       {
         "title": "Expression",
