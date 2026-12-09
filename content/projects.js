@@ -127,7 +127,7 @@ CONTENT.projects = {
         },
         {
           "type": "paragraph",
-          "text": "These commissions span individual practices, groups and institutional partnerships, with different artistic ambitions and application requirements."
+          "text": "These commissions span individual practices, groups and institutional partnerships, with diverse artistic ambitions and application requirements."
         },
         {
           "type": "paragraph",
