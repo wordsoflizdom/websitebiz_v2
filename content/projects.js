@@ -41,7 +41,7 @@ CONTENT.projects = {
         },
         {
           "type": "paragraph",
-          "text": "For projects that need: sustained management across artistic development, institutional partnerships and public presentation."
+          "text": "For comparable projects that need: sustained management across artistic development, institutional partnerships and public presentation."
         }
       ],
       "links": [
