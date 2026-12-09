@@ -34,7 +34,7 @@ CONTENT.home = {
   "hero": {
     "eyebrow": "{{descriptor}}",
     "headline": "The work *behind* the work.",
-    "text": "I work with established artists and cultural institutions to develop ambitious projects, find the money and the partners, and see them through, from first proposition to finished work."
+    "text": "I work with established artists and cultural institutions to develop ambitious projects, from initial proposal to finished work. I can help you make a plan, find the money and the partners, and bring the project to completion."
   },
   "audiences": {
     "label": "Who I work with",
