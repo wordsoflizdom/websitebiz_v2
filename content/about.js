@@ -57,7 +57,7 @@ CONTENT.about = {
   ],
   "cta": {
     "headline": "Have a project in development?",
-    "text": "Tell me what you're working on.",
+    "text": "Tell me what you're working on and how I can help.",
     "button": "Write to me"
   }
 };
