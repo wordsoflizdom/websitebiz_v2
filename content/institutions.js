@@ -42,7 +42,6 @@ CONTENT.institutions = {
     }
   ],
   "stance": {
-    "label": "What this is not",
     "text": "I don't replace your team. I add a layer to it for as long as the project needs, and I leave your people better positioned than when I found them."
   },
   "engagement": {
