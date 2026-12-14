@@ -7,13 +7,13 @@ CONTENT.about = {
   },
   "hero": {
     "eyebrow": "About",
-    "headline": "I work where artistic ambition meets the conditions that make it *possible.*"
+    "headline": "I work where artistic ambition meets the conditions it needs to be *realised*."
   },
   "portrait": "",
   "portraitAlt": "Portrait of Liz Dom",
   "paragraphs": [
-    "My practice spans artistic research, cultural production, funding, writing and institutional collaboration. I'm interested in what happens between an idea and its realisation, and in the people, structures and unlikely connections that help get it there.",
-    "I'm a trained fine artist, with an MFA from Kunstakademiet i Trondheim / NTNU, and I've spent over a decade working across work design and art and culture. I've worked extensively with established artists, cultural institutions, museums, universities and international cultural projects across South Africa, Scandinavia and parts of Europe.",
+    "My practice spans artistic research, cultural production, funding, writing and institutional collaboration. I'm interested in what happens between an idea and its realisation, and in the people, structures and sometimes unlikely connections that help get it there.",
+    "I'm a trained fine artist, with an MFA from Kunstakademiet i Trondheim / NTNU, and I've spent over a decade in organisational design, art and culture. I've worked extensively with established artists, cultural institutions, museums, universities and international cultural projects across South Africa, Scandinavia and parts of Europe.",
     "That's why I can walk into a project and quickly see what it requires. I know what a studio needs, what a funder is reading for and what a team can realistically deliver in a given week.",
     "I'm based in Johannesburg, South Africa, and work globally, adapting easily to different institutions, countries and ways of working. I take on a small number of projects at a time, so each one gets my full attention."
   ],
@@ -22,7 +22,7 @@ CONTENT.about = {
     "Artistic practice, from the inside.",
     "Research, and what it takes to make it usable.",
     "Cultural institutions, and how they decide.",
-    "Funding structures, and how a funder reads a proposal.",
+    "Funding structures, and how funders read a proposals.",
     "How partnerships are built and kept.",
     "How projects are delivered, and where they snag."
   ],
