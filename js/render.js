@@ -149,7 +149,7 @@
     var A = C.about;
     var portrait = A.portrait ? '<figure class="portrait"><img src="' + esc(A.portrait) + '" alt="' + esc(A.portraitAlt) + '"></figure>' : "";
     function list(label, items, cls) {
-      return '<div class="reveal" style="margin-bottom:3rem"><p class="label">' + t(label) + '</p><ul class="plain">' + items.map(function (x) { return "<li>" + t(x) + "</li>"; }).join("") + "</ul></div>";
+      return '<div class="reveal"><p class="label">' + t(label) + '</p><ul class="plain">' + items.map(function (x) { return "<li>" + t(x) + "</li>"; }).join("") + "</ul></div>";
     }
     return pageHero(A.hero) +
       '<section><div class="wrap grid"><div class="col-label">' + portrait + '</div><div class="col-main reveal">' + paras(A.paragraphs).replace("<p>", '<p class="lead">') + "</div></div></section>" +
@@ -157,7 +157,7 @@
       A.understands.map(function (x) { return "<li>" + t(x) + "</li>"; }).join("") + "</ul></div></div></section>" +
       '<section><div class="wrap grid"><div class="col-label"></div><div class="col-main">' +
       list(A.educationLabel, A.education.map(function (e) { return e.title + (e.detail ? " — " + e.detail : ""); })) +
-      list(A.experienceLabel, A.experience) + "</div></div></section>" +
+      "</div></div></section>" +
       cta(A.cta, "");
   };
 
