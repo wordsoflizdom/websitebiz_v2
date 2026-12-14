@@ -40,6 +40,18 @@ CONTENT.artists = {
   "stance": {
     "text": "I work on specific projects, alongside artists who know what they're making."
   },
+  "engagement": {
+    "label": "How we would work",
+    "text": "Engagements are scoped around the project, its stage and the kind of capacity required.",
+    "forms": [
+      "A focused intervention",
+      "A specific proposal",
+      "A period of research and development",
+      "Partnership development",
+      "Project delivery",
+      "Longer-term embedded capacity"
+    ]
+  },
   "cta": {
     "headline": "Have a project in development?",
     "text": "Tell me what you're working on and how I can help.",
