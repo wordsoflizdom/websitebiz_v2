@@ -25,7 +25,7 @@ CONTENT.projects = {
         },
         {
           "type": "paragraph",
-          "text": "I managed the project in support of co-leads Katrine Elise Agpalza Pedersen at Kunsthall Trondheim and Stefanie Hessler at Swiss Institute. My responsibilities spanned research, planning and development, stakeholder liaison, budget management and ongoing reporting, through to production and programming."
+          "text": "I managed the project in support of co-leads Katrine Elise Agpalza Pedersen at Kunsthall Trondheim (Norway) and Stefanie Hessler at Swiss Institute (United States). My responsibilities spanned research, planning and development, stakeholder liaison, budget management and ongoing reporting, through to production and programming."
         },
         {
           "type": "paragraph",
@@ -33,11 +33,11 @@ CONTENT.projects = {
         },
         {
           "type": "paragraph",
-          "text": "The collaboration brought together Kunsthall Trondheim, Swiss Institute, Art Hub Copenhagen, State of Concept Athens and Tropical Papers. Its public programme included exhibitions in Trondheim and Athens, residencies and a symposium in Copenhagen, and an online exhibition that remains accessible through Tropical Papers."
+          "text": "The collaboration brought together Art Hub Copenhagen (Denmark), Kunsthall Trondheim (Norway), State of Concept Athens (Greece), Swiss Institute (United States) and Tropical Papers (France). Its public programme included exhibitions in Trondheim and Athens, residencies and a symposium in Copenhagen, and an online exhibition that remains accessible through Tropical Papers."
         },
         {
           "type": "paragraph",
-          "text": "Participating artists were biarritzzz, Vivian Caccuri, Shu Lea Cheang, CUSS Group, Kyriaki Goni, Femke Herregraven and Berenice Olmedo."
+          "text": "Participating artists were Berenice Olmedo, biarritzzz, CUSS Group, Femke Herregraven, Kyriaki Goni, Shu Lea Cheang and Vivian Caccuri."
         },
         {
           "type": "paragraph",
@@ -65,7 +65,7 @@ CONTENT.projects = {
       "body": [
         {
           "type": "paragraph",
-          "text": "*More Meat Less Meat* brought artistic experimentation and food research into a public exhibition at Trondheim Kunstmuseum’s TKM Gråmølna in 2023. Featuring the Center for Genomic Gastronomy and Chicks on Speed, it invited audiences to explore possible food futures through multisensory artworks."
+          "text": "*More Meat Less Meat* brought artistic experimentation and food research into a public exhibition at Trondheim Kunstmuseum’s TKM Gråmølna (Norway) in 2023. Featuring the Center for Genomic Gastronomy and Chicks on Speed, it invited audiences to explore possible food futures through multisensory artworks."
         },
         {
           "type": "paragraph",
@@ -77,7 +77,7 @@ CONTENT.projects = {
         },
         {
           "type": "paragraph",
-          "text": "The exhibition was an output of MEATigation, a Norwegian Research Council-funded project examining the place of meat in Norwegian food practices and possibilities for more sustainable consumption."
+          "text": "The exhibition was an output of MEATigation, a project funded by the Research Council of Norway. It examined the place of meat in Norwegian food practices and possibilities for more sustainable consumption."
         },
         {
           "type": "paragraph",
@@ -167,7 +167,7 @@ CONTENT.projects = {
       "links": []
     },
     {
-      "title": "Kunstakademiet i Trondheim / NTNU",
+      "title": "Kunstakademiet i Trondheim / NTNU (Norway)",
       "year": "2023–2025",
       "category": "Exhibition production and art education",
       "role": "Roles: Exhibition Producer; Assistant Professor, Senior Lecturer & Course Coordinator",
@@ -202,7 +202,7 @@ CONTENT.projects = {
       ]
     },
     {
-      "title": "Lademoen Kunstnerverksteder / BABEL",
+      "title": "Lademoen Kunstnerverksteder / BABEL (Norway)",
       "year": "2024–2025",
       "category": "Communications and organisational development",
       "role": "Role: Head of Communications",
@@ -237,7 +237,7 @@ CONTENT.projects = {
       ]
     },
     {
-      "title": "Selected Projects with BetterWork / SiGNL",
+      "title": "Selected Projects with BetterWork / SiGNL (South Africa)",
       "year": "2017–2020",
       "category": "Service design, organisational learning and experience design",
       "role": "",
@@ -249,7 +249,7 @@ CONTENT.projects = {
         },
         {
           "type": "heading",
-          "text": "Gordon Institute of Business Science · 2019–2020"
+          "text": "Gordon Institute of Business Science (South Africa) · 2019–2020"
         },
         {
           "type": "paragraph",
@@ -257,7 +257,7 @@ CONTENT.projects = {
         },
         {
           "type": "heading",
-          "text": "ATKV · 2019"
+          "text": "ATKV (South Africa) · 2019"
         },
         {
           "type": "paragraph",
@@ -265,7 +265,7 @@ CONTENT.projects = {
         },
         {
           "type": "heading",
-          "text": "ABSA: The Security Maze · 2018"
+          "text": "ABSA (South Africa): The Security Maze · 2018"
         },
         {
           "type": "paragraph",
