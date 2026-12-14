@@ -8,7 +8,7 @@ CONTENT.institutions = {
   "hero": {
     "eyebrow": "For art & culture institutions",
     "headline": "More capacity. More *ways forward.*",
-    "intro": "Your team knows the programme. What it doesn't always have is the time to develop one more partnership, write one more funding case or document last year's project properly. I join as external specialist capacity, get up to speed quickly, and work alongside the people already there."
+    "intro": "Your team knows the programme. What it doesn't always have is the time to develop one more partnership, write one more funding case or document last year's project properly. I join as an external specialist, get up to speed quickly, and work alongside the people already there."
   },
   "situationsLabel": "When I'm brought in",
   "situations": [
@@ -43,7 +43,7 @@ CONTENT.institutions = {
   ],
   "stance": {
     "label": "What this is not",
-    "text": "I don't replace your team. I add a layer to it for as long as the project needs, and I leave your people better placed than I found them."
+    "text": "I don't replace your team. I add a layer to it for as long as the project needs, and I leave your people better positioned than when I found them."
   },
   "engagement": {
     "label": "How we would work",
