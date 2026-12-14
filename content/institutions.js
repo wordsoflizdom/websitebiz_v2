@@ -7,7 +7,7 @@ CONTENT.institutions = {
   },
   "hero": {
     "eyebrow": "For art & culture institutions",
-    "headline": "More capacity. More *ways forward.*",
+    "headline": "More capacity. More *ways* forward.",
     "intro": "Your team knows the programme. What it doesn't always have is the time to develop one more partnership, write one more funding case or document last year's project properly. I join as an external specialist, get up to speed quickly, and work alongside the people already there."
   },
   "situationsLabel": "When I'm brought in",
