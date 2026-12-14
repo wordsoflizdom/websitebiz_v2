@@ -8,7 +8,7 @@ CONTENT.artists = {
   "hero": {
     "eyebrow": "For established artists",
     "headline": "The work is yours. The *logistics* don't have to be.",
-    "intro": "At some point a project outgrows the time and infrastructure around it: a new body of work, a commission, a research-led exhibition, a publication across two countries. I join at that point, take on the parts that need sustained attention, and leave the practice where it belongs, with you."
+    "intro": "At some point a project outgrows the time and infrastructure around it: a new body of work, a commission, a research-led exhibition, a publication across two countries. I join at this point, take on the parts that need sustained attention, so the practice stays firmly with you."
   },
   "situationsLabel": "When I'm useful",
   "situations": [
@@ -18,44 +18,28 @@ CONTENT.artists = {
     },
     {
       "title": "Making the case",
-      "text": "A significant project needs a proposal that carries its artistic and intellectual weight without retreating into institutional language."
+      "text": "A significant project needs a proposal that keeps its artistic and intellectual weight and still speaks clearly to a funder, so it stands out from the pile."
+    },
+     {
+      "title": "Saying it clearly",
+      "text": "Complex ideas need research, writing, editing and documentation that stay faithful to the practice."
     },
     {
-      "title": "Finding the right opportunity",
-      "text": "There are many funds, residencies and institutional openings, and very few that fit. I find the ones that do and match them to the project."
+      "title": "Finding the right opportunities",
+      "text": "There are many funds, residencies and institutional openings, but often very few that fit perfectly. I locate the ones that do and match them to your project."
     },
     {
       "title": "Building the network around it",
-      "text": "Curators, institutions, partners, funders, researchers. I help the right people find the project, and the project find them."
+      "text": "Curators, institutions, partners, funders, researchers, audiences. I help the right people find the project, and the project find them."
     },
     {
       "title": "Making it happen",
       "text": "When the project has outgrown your available hours, I hold development, coordination and delivery, so you can stay in the work."
-    },
-    {
-      "title": "Saying it clearly",
-      "text": "Complex ideas need research, writing, editing and documentation that stay faithful to the practice."
     }
   ],
-  "stance": {
-    "label": "What this is not",
-    "text": "I don't manage careers and I don't rescue practices. I work on specific projects, with artists who already know what they are making."
-  },
-  "engagement": {
-    "label": "How we would work",
-    "text": "Engagements are scoped around the project, its stage and the kind of capacity required.",
-    "forms": [
-      "A focused intervention",
-      "A specific proposal",
-      "A period of research and development",
-      "Partnership development",
-      "Project delivery",
-      "Longer-term embedded capacity"
-    ]
-  },
   "cta": {
     "headline": "Have a project in development?",
-    "text": "Tell me what you're working on.",
+    "text": "Tell me what you're working on and how I can help.",
     "button": "Write to me"
   }
 };
