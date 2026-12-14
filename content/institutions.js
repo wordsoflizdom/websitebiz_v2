@@ -6,7 +6,7 @@ CONTENT.institutions = {
     "description": "External specialist capacity for museums, galleries, foundations and cultural organisations: programme development, funding, partnerships and delivery."
   },
   "hero": {
-    "eyebrow": "For art & culture institutions",
+    "eyebrow": "For art & culture institutions & organisations",
     "headline": "More capacity. More *ways* forward.",
     "intro": "Your team knows the programme. What it doesn't always have is the time to develop one more partnership, write one more funding case or document last year's project properly. I join as an external specialist, get up to speed quickly, and work alongside the people already there."
   },
