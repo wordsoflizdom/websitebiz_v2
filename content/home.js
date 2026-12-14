@@ -24,7 +24,7 @@ CONTENT.home = {
     },
     {
       "id": "about",
-      "show": true
+      "show": false
     },
     {
       "id": "cta",
