@@ -167,7 +167,7 @@ CONTENT.projects = {
       "links": []
     },
     {
-      "title": "Kunstakademiet i Trondheim / NTNU (Norway)",
+      "title": "Kunstakademiet i Trondheim / NTNU",
       "year": "2023–2025",
       "category": "Exhibition production and art education",
       "role": "Roles: Exhibition Producer; Assistant Professor, Senior Lecturer & Course Coordinator",
@@ -175,7 +175,7 @@ CONTENT.projects = {
       "body": [
         {
           "type": "paragraph",
-          "text": "My work at Trondheim Academy of Fine Art combined the production of public exhibitions with teaching and course coordination."
+          "text": "My work at Trondheim Academy of Fine Art (Norway) combined the production of public exhibitions with teaching and course coordination."
         },
         {
           "type": "paragraph",
@@ -202,7 +202,7 @@ CONTENT.projects = {
       ]
     },
     {
-      "title": "Lademoen Kunstnerverksteder / BABEL (Norway)",
+      "title": "Lademoen Kunstnerverksteder / BABEL",
       "year": "2024–2025",
       "category": "Communications and organisational development",
       "role": "Role: Head of Communications",
@@ -210,7 +210,7 @@ CONTENT.projects = {
       "body": [
         {
           "type": "paragraph",
-          "text": "Lademoen Kunstnerverksteder brings together artists’ studios, shared workshops, an international residency programme and the artist-run exhibition space BABEL."
+          "text": "Lademoen Kunstnerverksteder (Norway) brings together artists’ studios, shared workshops, an international residency programme and the artist-run exhibition space BABEL."
         },
         {
           "type": "paragraph",
@@ -237,7 +237,7 @@ CONTENT.projects = {
       ]
     },
     {
-      "title": "Selected Projects with BetterWork / SiGNL (South Africa)",
+      "title": "Selected Projects with BetterWork / SiGNL",
       "year": "2017–2020",
       "category": "Service design, organisational learning and experience design",
       "role": "",
