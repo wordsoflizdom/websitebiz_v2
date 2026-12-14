@@ -136,9 +136,9 @@
       var P = C[key];
       return pageHero(P.hero) +
         '<section><div class="wrap"><p class="label">' + t(P.situationsLabel) + "</p>" + rowsList(P.situations.map(function (x) { return { title: x.title, text: x.text }; })) + "</div></section>" +
-        '<section class="stance"><div class="wrap grid"><div class="col-label"><p class="label">' + t(P.stance.label) + '</p></div><div class="col-main reveal"><p class="statement">' + t(P.stance.text) + "</p></div></div></section>" +
-        '<section><div class="wrap grid"><div class="col-label"><p class="label">' + t(P.engagement.label) + '</p></div><div class="col-main reveal"><p class="lead" style="margin-bottom:2rem">' + t(P.engagement.text) +
-        '</p><ul class="plain">' + P.engagement.forms.map(function (f) { return "<li>" + t(f) + "</li>"; }).join("") + "</ul></div></div></section>" +
+        (P.stance ? '<section class="stance"><div class="wrap grid"><div class="col-label"><p class="label">' + t(P.stance.label) + '</p></div><div class="col-main reveal"><p class="statement">' + t(P.stance.text) + "</p></div></div></section>" : "") +
+        (P.engagement ? '<section><div class="wrap grid"><div class="col-label"><p class="label">' + t(P.engagement.label) + '</p></div><div class="col-main reveal"><p class="lead" style="margin-bottom:2rem">' + t(P.engagement.text) +
+        '</p><ul class="plain">' + P.engagement.forms.map(function (f) { return "<li>" + t(f) + "</li>"; }).join("") + "</ul></div></div></section>" : "") +
         cta(P.cta, as);
     };
   }
