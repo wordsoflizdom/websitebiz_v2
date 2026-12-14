@@ -37,6 +37,9 @@ CONTENT.artists = {
       "text": "When the project has outgrown your available hours, I hold development, coordination and delivery, so you can stay in the work."
     }
   ],
+  "stance": {
+    "text": "I work on specific projects, alongside artists who know what they're making."
+  },
   "cta": {
     "headline": "Have a project in development?",
     "text": "Tell me what you're working on and how I can help.",
